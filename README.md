@@ -6,7 +6,7 @@
 
 An enterprise-grade, step-by-step **VMware Cloud Foundation (VCF) 9.x** Production Planning, Deployment, Upgrade (**VCF 5.2.x → 9.x**), and **Backup/DR** guide designed for Infrastructure Architects, Platform Engineers, and **VCP-VCF** certification candidates.
 
-> **Companion Repository:** Practicing on constrained Home Lab hardware (**128 GB RAM / 1 TB Disk**)? Check out [VMware-HomeLab](https://github.com/mvp-imran/VMware-HomeLab).
+> **Companion Repository:** Want to practice these exact production architectures (3-node HA/DRS/vSAN, NSX eBGP ToR peering, VCF 9.x Bring-Up & Upgrades) on a **128 GB RAM / 1 TB Disk Home Lab** using a **One-Click Terraform Script + Single Admin Input File**? Check out [VMware-HomeLab](https://github.com/mvp-imran/VMware-HomeLab).
 
 ---
 
