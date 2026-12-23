@@ -75,6 +75,9 @@ flowchart TB
 | 🔄 [03-vcf-5.2-to-9.x-production-upgrade-guide.md](03-vcf-5.2-to-9.x-production-upgrade-guide.md) | Change-controlled **VCF 5.2.x → 9.x Upgrade Runbook**: Depot Token, `Aria Ops → VCF Ops`, SDDC Mgr, Identity Broker, NSX, vCenter, Rolling ESXi & **NSX Edges LAST** |
 | 🛡️ [04-backup-dr-and-day2-operations.md](04-backup-dr-and-day2-operations.md) | **3-2-1-1-0 Ransomware-Resilient Backup/DR**, VCF Live Recovery, Day-2 password/cert rotation, NSX DFW Zero-Trust & **VCP-VCF Exam Cheat Sheet** |
 | ✅ [scripts/vcf-prod-readiness-audit.ps1](scripts/vcf-prod-readiness-audit.ps1) | Non-invasive PowerShell pre-flight auditor validating **DNS (A + PTR)**, **TLS Certificate expiry (<60d warning)**, **MTU 9000 Jumbo Frames**, and **NTP** |
+| 💾 [blog/02-vsan-esa-vs-osa-architecture-and-troubleshooting.md](blog/02-vsan-esa-vs-osa-architecture-and-troubleshooting.md) | **Article:** vSAN ESA vs. OSA Architecture & Real-World Troubleshooting (Disk Health, Resyncs & Policies) |
+| 🛡️ [blog/03-ransomware-resilient-backup-dr-for-vcf.md](blog/03-ransomware-resilient-backup-dr-for-vcf.md) | **Article:** Designing 3-2-1-1-0 Ransomware-Resilient Backup & DR for vSphere and VCF 9.x |
+| 🔄 [blog/04-vcf-5.2-to-9.x-upgrade-pitfalls-and-prechecks.md](blog/04-vcf-5.2-to-9.x-upgrade-pitfalls-and-prechecks.md) | **Article:** VCF 5.2 to VCF 9.x Upgrade Pitfalls, Broadcom Depot Tokens & Pre-Check Automation |
 
 ---
 
