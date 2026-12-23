@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🏢 VMware-VCP
+# 🏢 VMware-VCF-9x
 ### Enterprise Production VCF 9.x Architecture, Deployment, Upgrade & VCP-VCF Reference
 **Greenfield Bring-Up • vSphere 8 Convergence • VCF 5.2 → 9.x Upgrades • Ransomware-Resilient Backup/DR**
 
-[![GitHub Stars](https://img.shields.io/github/stars/mvp-imran/VMware-VCP?style=for-the-badge&logo=github&color=gold)](https://github.com/mvp-imran/VMware-VCP/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mvp-imran/VMware-VCP?style=for-the-badge&logo=github&color=blue)](https://github.com/mvp-imran/VMware-VCP/network/members)
+[![GitHub Stars](https://img.shields.io/github/stars/mvp-imran/VMware-VCF-9x?style=for-the-badge&logo=github&color=gold)](https://github.com/mvp-imran/VMware-VCF-9x/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/mvp-imran/VMware-VCF-9x?style=for-the-badge&logo=github&color=blue)](https://github.com/mvp-imran/VMware-VCF-9x/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)](LICENSE)
-[![VCF 9.x](https://img.shields.io/badge/VMware%20Cloud%20Foundation-9.x%20%7C%205.2.x-0091DA?style=for-the-badge&logo=vmware)](https://github.com/mvp-imran/VMware-VCP)
+[![VCF 9.x](https://img.shields.io/badge/VMware%20Cloud%20Foundation-9.x%20%7C%205.2.x-0091DA?style=for-the-badge&logo=vmware)](https://github.com/mvp-imran/VMware-VCF-9x)
 [![Production Ready](https://img.shields.io/badge/Focus-Enterprise%20Production%20%7C%20VCP--VCF-2E8B57?style=for-the-badge)](#)
 
 [🗺️ Decision Matrix](#-choose-your-production-path) • [🏗️ Architecture](#️-enterprise-production-vcf-9x-architecture) • [📚 Runbooks](#-enterprise-runbooks--readiness-scripts) • [🧪 One-Click Home Lab](https://github.com/mvp-imran/VMware-HomeLab)
@@ -84,8 +84,8 @@ flowchart TB
 <summary><b>🖥️ Click to copy: Run Enterprise Pre-Flight Audit Script</b></summary>
 
 ```powershell
-git clone https://github.com/mvp-imran/VMware-VCP.git
-cd VMware-VCP
+git clone https://github.com/mvp-imran/VMware-VCF-9x.git
+cd VMware-VCF-9x
 
 .\scripts\vcf-prod-readiness-audit.ps1 `
   -DnsServer "10.10.10.10" `
@@ -99,7 +99,7 @@ cd VMware-VCP
 <details>
 <summary><b>⚖️ Click to compare: Home Lab vs. Enterprise Production Standards</b></summary>
 
-| Dimension | Home Lab ([VMware-HomeLab](https://github.com/mvp-imran/VMware-HomeLab)) | Enterprise Production (`VMware-VCP`) |
+| Dimension | Home Lab ([VMware-HomeLab](https://github.com/mvp-imran/VMware-HomeLab)) | Enterprise Production (`VMware-VCF-9x`) |
 | :--- | :--- | :--- |
 | **Management Hosts** | 3x Nested ESXi Eco (61 GB RAM) or 1x Single-Host | **Min 4 Physical HCL Hosts** (N+1 HA, FTT=1/2) |
 | **NSX Manager** | 1-Node Simple Mode | **3-Node HA Cluster + VIP** |
